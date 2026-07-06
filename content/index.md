@@ -5,12 +5,6 @@ Hi there! My name is Kwabena, some of you may know me as Kobby. I am a mechanica
 
 <div class="grid-container">
 
-<a href="Christian Faith Homepage" class="grid-item type-1">
-<div class="icon">✝️</div>
-<div class="title">Christian Faith</div>
-<div class="description">Contains all my notes on Living and Growing as a Christian</div>
-</a>
-
 <a href="Portfolio" class="grid-item type-2">
 <div class="icon">⚙️</div>
 <div class="title">Portfolio</div>
@@ -42,8 +36,6 @@ Hi there! My name is Kwabena, some of you may know me as Kobby. I am a mechanica
 </a>
 </div>
 
->[!info] Optimal Experience Check
->If you do not see any elements on the left or right of this page, you may have to zoom out to see them.
 
 
 
